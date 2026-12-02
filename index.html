@@ -1,630 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Her Universe | A Story Written in Stars</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>HER UNIVERSE | A Story Written in Stars</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <meta name="description"
+          content="A little universe of memories, dreams, and beautiful moments.">
 
-html {
-    scroll-behavior: smooth;
-}
+    <meta name="theme-color" content="#090614">
 
-body {
-    background: #0b0614;
-    color: white;
-    font-family: 'DM Sans', sans-serif;
-    overflow-x: hidden;
-}
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-/* NAVIGATION */
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
 
-header {
-    position: absolute;
-    top: 0;
-    width: 100%;
-    padding: 25px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    z-index: 10;
-    background: linear-gradient(#080311aa, transparent);
-}
-
-.logo {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 23px;
-    letter-spacing: 4px;
-    color: #e4c4ff;
-}
-
-nav {
-    display: flex;
-    gap: 35px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #e9d9fa;
-    font-size: 13px;
-    transition: .3s;
-}
-
-nav a:hover {
-    color: #c47aff;
-}
-
-.explore {
-    padding: 12px 25px;
-    border: 1px solid #bd7aff;
-    border-radius: 30px;
-    color: white;
-    text-decoration: none;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 100vh;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    padding: 100px 7%;
-    background:
-    linear-gradient(90deg, transparent 25%, #10071ebd 100%),
-    url("assets/hero-anime.png") center/cover no-repeat;
-}
-
-.hero-content {
-    width: 48%;
-    text-align: center;
-    animation: appear 1.5s ease;
-}
-
-.eyebrow {
-    color: #d5a8ff;
-    letter-spacing: 4px;
-    font-size: 11px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(65px, 9vw, 110px);
-    font-style: italic;
-    font-weight: 400;
-    color: #d5a0ff;
-    text-shadow: 0 0 35px #b45cff;
-}
-
-.hero h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 29px;
-    font-weight: 400;
-    font-style: italic;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    color: #c9b9da;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 19px;
-    line-height: 1.7;
-    margin: 20px 0 30px;
-}
-
-.button {
-    display: inline-block;
-    padding: 15px 30px;
-    border: 1px solid #c68aff;
-    border-radius: 40px;
-    color: white;
-    text-decoration: none;
-    background: #9b50cf30;
-    box-shadow: 0 0 25px #a34cff55;
-    transition: .4s;
-}
-
-.button:hover {
-    background: #a34cff;
-    transform: translateY(-5px);
-    box-shadow: 0 0 40px #b45cff;
-}
-
-.caption {
-    position: absolute;
-    bottom: 30px;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    font-family: 'Cormorant Garamond', serif;
-    letter-spacing: 4px;
-    font-size: 12px;
-    color: #d9c2ec;
-}
-
-/* COMMON SECTIONS */
-
-section:not(.hero) {
-    padding: 110px 8%;
-}
-
-.label {
-    color: #c28aff;
-    font-size: 11px;
-    letter-spacing: 4px;
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.heading {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(42px, 6vw, 70px);
-    font-weight: 400;
-    text-align: center;
-    line-height: 1.1;
-}
-
-.heading em {
-    color: #c28aff;
-}
-
-/* STORY */
-
-.story {
-    background: radial-gradient(ellipse, #29143e, #0b0614 75%);
-}
-
-.cards {
-    max-width: 1000px;
-    margin: 65px auto 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-}
-
-.card {
-    padding: 45px;
-    min-height: 310px;
-    background: linear-gradient(145deg, #ffffff12, #ffffff04);
-    border: 1px solid #b77aff55;
-    transition: .4s;
-}
-
-.card:hover {
-    transform: translateY(-10px);
-    border-color: #d5a0ff;
-    box-shadow: 0 15px 45px #9a4bff25;
-}
-
-.card .icon {
-    font-size: 35px;
-    color: #d3a0ff;
-    margin-bottom: 30px;
-}
-
-.card h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 43px;
-    font-weight: 400;
-    margin: 15px 0;
-}
-
-.card p {
-    color: #c5b5d5;
-    line-height: 1.9;
-    font-size: 14px;
-}
-
-.card small {
-    color: #c28aff;
-    letter-spacing: 3px;
-}
-
-/* MEMORIES */
-
-.memories {
-    text-align: center;
-    background: linear-gradient(#0b0614, #1c0d2c);
-}
-
-.memories blockquote {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(35px, 5vw, 60px);
-    font-style: italic;
-    margin: 50px auto 25px;
-}
-
-.memories blockquote span {
-    color: #c28aff;
-}
-
-.memory-grid {
-    max-width: 950px;
-    margin: 65px auto 0;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.memory {
-    padding: 30px 20px;
-    background: #ffffff08;
-    border-top: 1px solid #bd82ff;
-}
-
-.memory h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 25px;
-    margin: 15px 0;
-}
-
-.memory p {
-    font-family: 'Cormorant Garamond', serif;
-    color: #bbaaca;
-    font-style: italic;
-}
-
-/* FINAL */
-
-.final {
-    min-height: 650px;
-    text-align: center;
-    background: radial-gradient(ellipse, #482365, #0b0614 75%);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.final .star {
-    font-size: 60px;
-    color: #d7aaff;
-    margin: 30px;
-    animation: glow 3s infinite alternate;
-}
-
-.final p {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 20px;
-    line-height: 1.8;
-    color: #d4c3e4;
-    margin: 30px 0;
-}
-
-footer {
-    padding: 30px;
-    text-align: center;
-    color: #a994ba;
-    letter-spacing: 4px;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 12px;
-    border-top: 1px solid #ffffff15;
-}
-
-/* ANIMATIONS */
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes glow {
-    from { text-shadow: 0 0 10px #b77aff; }
-    to { text-shadow: 0 0 40px #d5a0ff; }
-}
-
-/* FLOATING PARTICLES */
-
-.particle {
-    position: fixed;
-    pointer-events: none;
-    color: #d5a0ff;
-    z-index: 2;
-    animation: float 8s linear infinite;
-}
-
-@keyframes float {
-    0% {
-        transform: translateY(100vh) rotate(0deg);
-        opacity: 0;
-    }
-    20% { opacity: .8; }
-    100% {
-        transform: translateY(-10vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-/* MOBILE */
-
-@media(max-width: 760px) {
-
-    header {
-        padding: 20px;
-    }
-
-    nav {
-        display: none;
-    }
-
-    .logo {
-        font-size: 17px;
-    }
-
-    .hero {
-        min-height: 850px;
-        justify-content: center;
-        align-items: flex-end;
-        padding: 50px 5% 130px;
-        background:
-        linear-gradient(0deg, #0b0614 0%, #0b0614aa 30%, transparent 75%),
-        url("assets/hero-anime.png") 35% center/cover no-repeat;
-    }
-
-    .hero-content {
-        width: 100%;
-        padding: 20px 5px;
-        background: #0b061455;
-    }
-
-    .hero h1 {
-        font-size: 65px;
-    }
-
-    .hero h2 {
-        font-size: 23px;
-    }
-
-    .hero p {
-        font-size: 17px;
-    }
-
-    section:not(.hero) {
-        padding: 85px 7%;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .memory-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .card {
-        padding: 30px;
-    }
-
-    .caption {
-        font-size: 9px;
-        letter-spacing: 2px;
-    }
-
-    .explore {
-        font-size: 11px;
-        padding: 10px 15px;
-    }
-}
-
-</style>
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <div class="logo">✧ HER UNIVERSE</div>
+    <!-- Background Particles -->
+    <div class="particle-container" id="particles"></div>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#story">Our Story</a>
-        <a href="#memories">Memories</a>
-        <a href="#forever">Forever</a>
-    </nav>
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">HER UNIVERSE<span> ♡</span></a>
 
-    <a href="#story" class="explore">Explore ↗</a>
-</header>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#memories">Memories</a>
+            <a href="#forever">A Wish</a>
+        </nav>
+    </header>
 
-<!-- HERO -->
 
-<section class="hero" id="home">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-    <div class="hero-content">
-
-        <div class="eyebrow">
-            ✦ A LITTLE CORNER OF THE UNIVERSE ✦
+        <div class="hero-image">
+            <img src="hero-anime.png"
+                 alt="Anime illustration beneath a beautiful purple moon">
         </div>
 
-        <h2>In a universe full of billions...</h2>
+        <div class="hero-content reveal">
 
-        <h1>Favourite ♡</h1>
+            <p class="eyebrow">✦ A LITTLE UNIVERSE OF OUR OWN ✦</p>
 
-        <p>
-            One soul became my favourite.<br>
-            Some stories are written in stars,<br>
-            others are written in the heart.
-        </p>
+            <h1>
+                HER <span>UNIVERSE</span>
+            </h1>
 
-        <a href="#story" class="button">
-            ✧ Discover Our Story →
-        </a>
+            <h2>A Story Written in Stars</h2>
 
-    </div>
+            <p class="hero-description">
+                In a universe full of billions of people,
+                one soul became my favourite chapter.
+            </p>
 
-    <div class="caption">
-        HER UNIVERSE — A STORY WRITTEN IN STARS
-    </div>
+            <a href="#story" class="primary-btn">
+                Discover Our Story <span>→</span>
+            </a>
 
-</section>
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
 
-<!-- OUR STORY -->
+        </div>
 
-<section class="story" id="story">
+    </section>
 
-    <div class="label">CHAPTER 01 ✧ TWO DIFFERENT WORLDS</div>
 
-    <h2 class="heading">
-        Different worlds.<br>
-        <em>One beautiful connection.</em>
-    </h2>
+    <!-- OUR STORY SECTION -->
+    <section class="story section" id="story">
 
-    <div class="cards">
+        <div class="section-heading reveal">
 
-        <div class="card">
+            <p class="eyebrow">✦ TWO DIFFERENT WORLDS ✦</p>
 
-            <div class="icon">⌘</div>
-
-            <small>THE DREAM BUILDER</small>
-
-            <h3>He builds tomorrow.</h3>
+            <h2>Our Little <span>Story</span></h2>
 
             <p>
-                A boy with a thousand dreams.
-                Spending nights learning, coding
-                and creating something meaningful.
-
-                Every line of code is another step
-                towards the future he imagines.
+                Sometimes the most beautiful stories
+                begin without anyone planning them.
             </p>
 
         </div>
 
-        <div class="card">
 
-            <div class="icon">☾</div>
+        <div class="story-grid">
 
-            <small>THE QUIET MAGIC</small>
+            <!-- Boy -->
+            <div class="story-card reveal">
 
-            <h3>She makes life beautiful.</h3>
+                <div class="card-icon">💻</div>
+
+                <h3>The Dream Builder</h3>
+
+                <p>
+                    A boy with a thousand dreams, a laptop,
+                    and countless projects to complete.
+
+                    He spends his nights learning, building,
+                    and working towards a future filled
+                    with possibilities.
+                </p>
+
+                <span class="card-caption">
+                    BUILDING TOMORROW ✦
+                </span>
+
+            </div>
+
+
+            <!-- Girl -->
+            <div class="story-card reveal">
+
+                <div class="card-icon">🌙</div>
+
+                <h3>The Quiet Magic</h3>
+
+                <p>
+                    A girl whose presence makes ordinary
+                    moments feel special.
+
+                    Even when distance and busy schedules
+                    make conversations difficult,
+                    understanding and little gestures matter.
+                </p>
+
+                <span class="card-caption">
+                    A BEAUTIFUL PRESENCE ✦
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+    <section class="memories section" id="memories">
+
+        <div class="section-heading reveal">
+
+            <p class="eyebrow">✦ MOMENTS BEYOND WORDS ✦</p>
+
+            <h2>Our <span>Memories</span></h2>
 
             <p>
-                A person whose presence makes
-                ordinary moments special.
-
-                A little kindness, a little laughter
-                and memories worth keeping.
+                Every little moment deserves a place
+                in this universe.
             </p>
 
         </div>
 
-    </div>
 
-</section>
+        <div class="memory-intro reveal">
 
-<!-- MEMORIES -->
+            <p>
+                "Some moments are too beautiful to explain.
+                They simply deserve to be remembered."
+            </p>
 
-<section class="memories" id="memories">
-
-    <div class="label">CHAPTER 02 ✧ THE LITTLE THINGS</div>
-
-    <h2 class="heading">Some moments are <em>timeless.</em></h2>
-
-    <blockquote>
-        "Even the smallest moments<br>
-        can become <span>beautiful memories.</span>"
-    </blockquote>
-
-    <p style="color:#bbaaca;font-family:Georgia;font-style:italic;">
-        It's always the little things that make a story special.
-    </p>
-
-    <div class="memory-grid">
-
-        <div class="memory">
-            <div>✧ 01</div>
-            <h3>Little Conversations</h3>
-            <p>Words that brighten an ordinary day.</p>
         </div>
 
-        <div class="memory">
-            <div>✧ 02</div>
-            <h3>Beautiful Dreams</h3>
-            <p>Two people growing towards brighter days.</p>
+
+        <!-- Anime Collage -->
+        <div class="anime-gallery reveal">
+
+            <img src="story-scenes.png"
+                 alt="Six illustrated anime moments from our story">
+
         </div>
 
-        <div class="memory">
-            <div>✧ 03</div>
-            <h3>Quiet Support</h3>
-            <p>Being there and understanding each other.</p>
+
+        <div class="memory-caption reveal">
+
+            <span>✦</span>
+            <p>Six moments. One beautiful universe.</p>
+            <span>✦</span>
+
         </div>
 
-    </div>
+    </section>
 
-</section>
 
-<!-- FINAL MESSAGE -->
+    <!-- DREAM SECTION -->
+    <section class="dream-section section">
 
-<section class="final" id="forever">
+        <div class="dream-content reveal">
 
-    <div class="label">CHAPTER 03 ✧ A WISH UNDER THE STARS</div>
+            <p class="eyebrow">✦ BEYOND THE DISTANCE ✦</p>
 
-    <div class="star">✧</div>
+            <h2>Dreams Take <span>Time</span></h2>
 
-    <h2 class="heading">
-        May every dream<br>
-        find its <em>way to the stars.</em>
-    </h2>
+            <p>
+                Not every day will be perfect.
+                Sometimes work gets busy, time passes quickly,
+                and words remain unsaid.
 
-    <p>
-        Keep growing. Keep learning.<br>
-        Make time for the people who matter.<br>
-        And never stop creating something beautiful.
-    </p>
+                But a beautiful future is built through
+                patience, effort, understanding,
+                and making time for the people who matter.
+            </p>
 
-    <a href="#home" class="button">
-        ↑ Back to the beginning
-    </a>
+            <div class="dream-symbol">✧</div>
 
-</section>
+        </div>
 
-<footer>
-    HER UNIVERSE ✧ A STORY WRITTEN IN STARS
-</footer>
+    </section>
 
-<script>
 
-// Floating magical particles
+    <!-- FINAL SECTION -->
+    <section class="forever section" id="forever">
 
-function createParticle() {
+        <div class="final-content reveal">
 
-    const particle = document.createElement("div");
+            <p class="eyebrow">✦ A WISH UNDER THE STARS ✦</p>
 
-    particle.className = "particle";
+            <h2>
+                In Every <span>Universe...</span>
+            </h2>
 
-    particle.innerHTML = Math.random() > 0.5 ? "✦" : "✧";
+            <p class="final-message">
+                May every dream find its way home.
 
-    particle.style.left = Math.random() * 100 + "vw";
+                May every difficult day lead to something beautiful.
 
-    particle.style.fontSize = (10 + Math.random() * 15) + "px";
+                And may the future be filled with
+                peaceful moments, endless possibilities,
+                and reasons to smile.
+            </p>
 
-    particle.style.animationDuration = (5 + Math.random() * 8) + "s";
+            <div class="final-heart">♡</div>
 
-    document.body.appendChild(particle);
+            <h3>To a Beautiful Tomorrow.</h3>
 
-    setTimeout(() => {
-        particle.remove();
-    }, 13000);
+            <p class="signature">
+                A story written in stars.
+            </p>
 
-}
+        </div>
 
-setInterval(createParticle, 500);
+    </section>
 
-</script>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>MADE WITH ♡ AND A LITTLE BIT OF MAGIC</p>
+
+        <p class="footer-title">HER UNIVERSE © 2026</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
