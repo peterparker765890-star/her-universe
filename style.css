@@ -1,0 +1,429 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0614;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+    background: linear-gradient(#080311aa, transparent);
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    letter-spacing: 4px;
+    color: #e4c4ff;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e9d9fa;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c47aff;
+}
+
+.explore {
+    padding: 12px 25px;
+    border: 1px solid #bd7aff;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 100px 7%;
+
+    background:
+        linear-gradient(90deg, transparent 25%, #10071ebd 100%),
+        url("assets/hero-anime.png") center/cover no-repeat;
+}
+
+.hero-content {
+    width: 48%;
+    text-align: center;
+    animation: appear 1.5s ease;
+}
+
+.eyebrow {
+    color: #d5a8ff;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 9vw, 110px);
+    font-style: italic;
+    font-weight: 400;
+    color: #d5a0ff;
+    text-shadow: 0 0 35px #b45cff;
+}
+
+.hero h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #c9b9da;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.7;
+    margin: 20px 0 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid #c68aff;
+    border-radius: 40px;
+    color: white;
+    text-decoration: none;
+    background: #9b50cf30;
+    box-shadow: 0 0 25px #a34cff55;
+    transition: .4s;
+}
+
+.button:hover {
+    background: #a34cff;
+    transform: translateY(-5px);
+    box-shadow: 0 0 40px #b45cff;
+}
+
+.caption {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #d9c2ec;
+}
+
+/* COMMON SECTIONS */
+
+section:not(.hero) {
+    padding: 110px 8%;
+}
+
+.label {
+    color: #c28aff;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 70px);
+    font-weight: 400;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.heading em {
+    color: #c28aff;
+}
+
+/* STORY SECTION */
+
+.story {
+    background: radial-gradient(ellipse, #29143e, #0b0614 75%);
+}
+
+.cards {
+    max-width: 1000px;
+    margin: 65px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card {
+    padding: 45px;
+    min-height: 310px;
+    background: linear-gradient(145deg, #ffffff12, #ffffff04);
+    border: 1px solid #b77aff55;
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #d5a0ff;
+    box-shadow: 0 15px 45px #9a4bff25;
+}
+
+.card .icon {
+    font-size: 35px;
+    color: #d3a0ff;
+    margin-bottom: 30px;
+}
+
+.card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #c5b5d5;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.card small {
+    color: #c28aff;
+    letter-spacing: 3px;
+}
+
+/* MEMORIES SECTION */
+
+.memories {
+    text-align: center;
+    background: linear-gradient(#0b0614, #1c0d2c);
+}
+
+.memories blockquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(35px, 5vw, 60px);
+    font-style: italic;
+    margin: 50px auto 25px;
+}
+
+.memories blockquote span {
+    color: #c28aff;
+}
+
+.memory-grid {
+    max-width: 950px;
+    margin: 65px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.memory {
+    padding: 30px 20px;
+    background: #ffffff08;
+    border-top: 1px solid #bd82ff;
+}
+
+.memory h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.memory p {
+    font-family: 'Cormorant Garamond', serif;
+    color: #bbaaca;
+    font-style: italic;
+}
+
+/* FINAL SECTION */
+
+.final {
+    min-height: 650px;
+    text-align: center;
+    background: radial-gradient(ellipse, #482365, #0b0614 75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.final .star {
+    font-size: 60px;
+    color: #d7aaff;
+    margin: 30px;
+    animation: glow 3s infinite alternate;
+}
+
+.final p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #d4c3e4;
+    margin: 30px 0;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #a994ba;
+    letter-spacing: 4px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    border-top: 1px solid #ffffff15;
+}
+
+/* ANIMATIONS */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #b77aff;
+    }
+
+    to {
+        text-shadow: 0 0 40px #d5a0ff;
+    }
+}
+
+/* FLOATING PARTICLES */
+
+.particle {
+    position: fixed;
+    pointer-events: none;
+    color: #d5a0ff;
+    z-index: 2;
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: .8;
+    }
+
+    100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 760px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .hero {
+        min-height: 850px;
+        justify-content: center;
+        align-items: flex-end;
+        padding: 50px 5% 130px;
+
+        background:
+            linear-gradient(0deg, #0b0614 0%, #0b0614aa 30%, transparent 75%),
+            url("assets/hero-anime.png") 35% center/cover no-repeat;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 20px 5px;
+        background: #0b061455;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    section:not(.hero) {
+        padding: 85px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 30px;
+    }
+
+    .caption {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .explore {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+}
