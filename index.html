@@ -1,270 +1,433 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090611">
 
-    <title>HER UNIVERSE | A Story Written in Stars</title>
+<title>HER UNIVERSE | A Story Written in Stars</title>
 
-    <meta name="description"
-          content="A little universe of memories, dreams, and beautiful moments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <meta name="theme-color" content="#090614">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
-
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Background Particles -->
-    <div class="particle-container" id="particles"></div>
+<!-- INTRO -->
+<div class="intro" id="intro">
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="#home" class="logo">HER UNIVERSE<span> ♡</span></a>
+    <div class="intro-stars">✦ · ✧ · ✦</div>
 
-        <nav class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#story">Our Story</a>
-            <a href="#memories">Memories</a>
-            <a href="#forever">A Wish</a>
-        </nav>
-    </header>
+    <p>A LITTLE UNIVERSE OF OUR OWN</p>
+
+    <h1>HER <span>UNIVERSE</span></h1>
+
+    <button id="enter">
+        ENTER THE UNIVERSE ↗
+    </button>
+
+</div>
 
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
+<!-- STARS -->
+<div class="stars" id="stars"></div>
 
-        <div class="hero-image">
-            <img src="hero-anime.png"
-                 alt="Anime illustration beneath a beautiful purple moon">
+
+<!-- NAVIGATION -->
+<header class="navbar">
+
+    <a class="brand" href="#home">
+        HER UNIVERSE <span>✦</span>
+    </a>
+
+    <button class="menu" id="menu">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#memories">Memories</a>
+        <a href="#moments">Moments</a>
+        <a href="#letter">A Letter</a>
+    </nav>
+
+    <button class="music" id="music">
+        ♫ <b>Music off</b>
+    </button>
+
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-art"></div>
+    <div class="hero-shade"></div>
+
+    <div class="hero-content reveal">
+
+        <p class="eyebrow">
+            ✦ A LITTLE UNIVERSE OF OUR OWN ✦
+        </p>
+
+        <p class="kicker">
+            SOME STORIES FEEL LIKE STARDUST
+        </p>
+
+        <h1>HER <span>UNIVERSE</span></h1>
+
+        <h2>A Story Written in Stars</h2>
+
+        <p class="hero-copy">
+            In a universe full of billions of people,<br>
+            one soul became a favourite chapter.
+        </p>
+
+        <a class="button" href="#story">
+            Discover the story <span>↘</span>
+        </a>
+
+        <div class="scroll">
+            SCROLL TO EXPLORE
+            <i></i>
         </div>
 
-        <div class="hero-content reveal">
+    </div>
 
-            <p class="eyebrow">✦ A LITTLE UNIVERSE OF OUR OWN ✦</p>
+    <span class="side-note">
+        A SMALL WORLD · INFINITE POSSIBILITIES
+    </span>
 
-            <h1>
-                HER <span>UNIVERSE</span>
-            </h1>
-
-            <h2>A Story Written in Stars</h2>
-
-            <p class="hero-description">
-                In a universe full of billions of people,
-                one soul became my favourite chapter.
-            </p>
-
-            <a href="#story" class="primary-btn">
-                Discover Our Story <span>→</span>
-            </a>
-
-            <div class="scroll-indicator">
-                <span>SCROLL TO EXPLORE</span>
-                <div class="scroll-line"></div>
-            </div>
-
-        </div>
-
-    </section>
+</section>
 
 
-    <!-- OUR STORY SECTION -->
-    <section class="story section" id="story">
+<!-- STORY SECTION -->
+<section class="section story" id="story">
 
-        <div class="section-heading reveal">
+    <div class="heading reveal">
 
-            <p class="eyebrow">✦ TWO DIFFERENT WORLDS ✦</p>
+        <p class="eyebrow">✦ TWO DIFFERENT WORLDS ✦</p>
 
-            <h2>Our Little <span>Story</span></h2>
+        <h2>Our Little <em>Story</em></h2>
+
+        <p>
+            Two different journeys, each carrying its own kind of magic.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <article class="card reveal">
+
+            <small>01 / THE DREAMER</small>
+
+            <div class="icon">⌨</div>
+
+            <h3>The Dream Builder</h3>
 
             <p>
-                Sometimes the most beautiful stories
-                begin without anyone planning them.
+                A boy with a hoodie, a laptop, and a thousand ideas.
+                He keeps learning, creating, and building—one line of
+                code and one little step at a time.
             </p>
 
+            <label>BUILDING TOMORROW ✦</label>
+
+        </article>
+
+
+        <article class="card reveal">
+
+            <small>02 / THE QUIET MAGIC</small>
+
+            <div class="icon">☾</div>
+
+            <h3>The Quiet Magic</h3>
+
+            <p>
+                A girl whose presence can make an ordinary day feel
+                special. Her time and feelings matter, and thoughtful
+                little moments can mean more than grand words.
+            </p>
+
+            <label>A BEAUTIFUL PRESENCE ✦</label>
+
+        </article>
+
+    </div>
+
+    <p class="story-note reveal">
+        A meaningful story is not about being perfect.
+        It is about listening, understanding, and making time.
+    </p>
+
+</section>
+
+
+<!-- MEMORIES -->
+<section class="section memories" id="memories">
+
+    <div class="heading reveal">
+
+        <p class="eyebrow">✦ MOMENTS BEYOND WORDS ✦</p>
+
+        <h2>A Gallery of <em>Dreams</em></h2>
+
+        <p>
+            Little scenes, quiet feelings, and a sky full of possibilities.
+        </p>
+
+    </div>
+
+
+    <div class="collage reveal">
+
+        <img
+            src="file_00000000a0e4821298266081b58fe4e3.png"
+            alt="Anime story scenes collage"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('missing')"
+        >
+
+        <div class="fallback">
+            ✧ Your anime memory artwork will appear here ✧
         </div>
 
+    </div>
 
-        <div class="story-grid">
+    <p class="caption">
+        ✦ SIX MOMENTS. ONE LITTLE UNIVERSE. ✦
+    </p>
 
-            <!-- Boy -->
-            <div class="story-card reveal">
+</section>
 
-                <div class="card-icon">💻</div>
 
-                <h3>The Dream Builder</h3>
+<!-- DREAM SECTION -->
+<section class="dream">
 
+    <div class="dream-inner reveal">
+
+        <p class="eyebrow">✦ BEYOND THE DISTANCE ✦</p>
+
+        <h2>Dreams Take <em>Time</em></h2>
+
+        <p>
+            Some days become busy. Sometimes a project takes longer
+            than expected, and a conversation gets postponed.
+
+            But care is also shown by making time, keeping promises,
+            listening, and remembering that people matter more than
+            a busy schedule.
+        </p>
+
+        <div class="constellation">
+            ✧ · ✦ · ✧
+        </div>
+
+        <p class="signoff">
+            One step at a time. One day at a time.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TIMELINE -->
+<section class="section moments" id="moments">
+
+    <div class="heading reveal">
+
+        <p class="eyebrow">✦ A FEW CHAPTERS ✦</p>
+
+        <h2>Written in <em>Little Moments</em></h2>
+
+        <p>
+            Not a perfect fairytale—just a reminder that
+            small things can be meaningful.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <article class="moment reveal">
+
+            <b>✦</b>
+
+            <div>
+                <small>CHAPTER 01</small>
+                <h3>A New Beginning</h3>
                 <p>
-                    A boy with a thousand dreams, a laptop,
-                    and countless projects to complete.
-
-                    He spends his nights learning, building,
-                    and working towards a future filled
-                    with possibilities.
+                    Every beautiful journey starts with a simple moment.
                 </p>
-
-                <span class="card-caption">
-                    BUILDING TOMORROW ✦
-                </span>
-
             </div>
 
+        </article>
 
-            <!-- Girl -->
-            <div class="story-card reveal">
 
-                <div class="card-icon">🌙</div>
+        <article class="moment reveal">
 
-                <h3>The Quiet Magic</h3>
+            <b>☾</b>
 
+            <div>
+                <small>CHAPTER 02</small>
+                <h3>Learning to Understand</h3>
                 <p>
-                    A girl whose presence makes ordinary
-                    moments feel special.
-
-                    Even when distance and busy schedules
-                    make conversations difficult,
-                    understanding and little gestures matter.
+                    Listening with patience can make even quiet
+                    moments feel understood.
                 </p>
-
-                <span class="card-caption">
-                    A BEAUTIFUL PRESENCE ✦
-                </span>
-
             </div>
 
-        </div>
-
-    </section>
+        </article>
 
 
-    <!-- MEMORIES SECTION -->
-    <section class="memories section" id="memories">
+        <article class="moment reveal">
 
-        <div class="section-heading reveal">
+            <b>✧</b>
 
-            <p class="eyebrow">✦ MOMENTS BEYOND WORDS ✦</p>
+            <div>
+                <small>CHAPTER 03</small>
+                <h3>Building Tomorrow</h3>
+                <p>
+                    Dreams grow through effort, balance, kindness,
+                    and time.
+                </p>
+            </div>
 
-            <h2>Our <span>Memories</span></h2>
+        </article>
 
-            <p>
-                Every little moment deserves a place
-                in this universe.
-            </p>
+    </div>
 
-        </div>
-
-
-        <div class="memory-intro reveal">
-
-            <p>
-                "Some moments are too beautiful to explain.
-                They simply deserve to be remembered."
-            </p>
-
-        </div>
+</section>
 
 
-        <!-- Anime Collage -->
-        <div class="anime-gallery reveal">
+<!-- INTERACTIVE LETTER -->
+<section class="letter-section" id="letter">
 
-            <img src="story-scenes.png"
-                 alt="Six illustrated anime moments from our story">
+    <div class="heading reveal">
 
-        </div>
+        <p class="eyebrow">✦ A NOTE FROM THE HEART ✦</p>
 
+        <h2>A Little <em>Letter</em></h2>
 
-        <div class="memory-caption reveal">
+        <p>
+            There are a few words tucked away just for this page.
+        </p>
 
-            <span>✦</span>
-            <p>Six moments. One beautiful universe.</p>
-            <span>✦</span>
-
-        </div>
-
-    </section>
+    </div>
 
 
-    <!-- DREAM SECTION -->
-    <section class="dream-section section">
+    <div class="envelope-wrap reveal">
 
-        <div class="dream-content reveal">
+        <button class="envelope" id="envelope">
 
-            <p class="eyebrow">✦ BEYOND THE DISTANCE ✦</p>
+            <span class="flap"></span>
 
-            <h2>Dreams Take <span>Time</span></h2>
+            <span class="seal">♡</span>
+
+            <span class="tap">TAP TO OPEN</span>
+
+        </button>
+
+
+        <article class="paper" id="paper" hidden>
+
+            <small>A LITTLE REMINDER</small>
+
+            <h3>You matter.</h3>
 
             <p>
-                Not every day will be perfect.
-                Sometimes work gets busy, time passes quickly,
-                and words remain unsaid.
-
-                But a beautiful future is built through
-                patience, effort, understanding,
-                and making time for the people who matter.
+                Even when days get busy, kindness should never
+                become an afterthought. Your dreams deserve to
+                be chased, and the people who matter deserve
+                time, honesty, and care.
             </p>
 
-            <div class="dream-symbol">✧</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FINAL SECTION -->
-    <section class="forever section" id="forever">
-
-        <div class="final-content reveal">
-
-            <p class="eyebrow">✦ A WISH UNDER THE STARS ✦</p>
-
-            <h2>
-                In Every <span>Universe...</span>
-            </h2>
-
-            <p class="final-message">
-                May every dream find its way home.
-
-                May every difficult day lead to something beautiful.
-
-                And may the future be filled with
-                peaceful moments, endless possibilities,
-                and reasons to smile.
+            <p>
+                May the days ahead bring more understanding,
+                more laughter, and many reasons to feel hopeful.
             </p>
 
-            <div class="final-heart">♡</div>
+            <i>
+                With warm wishes, under the same sky. ✦
+            </i>
 
-            <h3>To a Beautiful Tomorrow.</h3>
+        </article>
 
-            <p class="signature">
-                A story written in stars.
-            </p>
+    </div>
 
-        </div>
-
-    </section>
+</section>
 
 
-    <!-- FOOTER -->
-    <footer class="footer">
+<!-- FINAL WISH -->
+<section class="final">
 
-        <p>MADE WITH ♡ AND A LITTLE BIT OF MAGIC</p>
+    <div class="final-stars">
+        ✦ · ✧ · ✦
+    </div>
 
-        <p class="footer-title">HER UNIVERSE © 2026</p>
+    <p class="eyebrow reveal">
+        ✦ A WISH UNDER THE STARS ✦
+    </p>
 
-    </footer>
+    <h2 class="reveal">
+        In Every <em>Universe...</em>
+    </h2>
+
+    <p class="final-copy reveal">
+        May every dream find its way home.
+        May every difficult day lead to something beautiful.
+        And may the future be filled with peaceful moments,
+        endless possibilities, and reasons to smile.
+    </p>
+
+    <div class="heart reveal">♡</div>
+
+    <h3 class="reveal">
+        To a Beautiful Tomorrow.
+    </h3>
+
+    <p class="signature reveal">
+        A story written in stars.
+    </p>
+
+</section>
+
+</main>
 
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+<!-- FOOTER -->
+<footer>
+
+    <a href="#home">HER UNIVERSE ✦</a>
+
+    <p>
+        MADE WITH CARE, CURIOSITY & A LITTLE BIT OF MAGIC
+    </p>
+
+    <small>
+        © 2026 · A STORY WRITTEN IN STARS
+    </small>
+
+</footer>
+
+
+<!-- OPTIONAL MUSIC -->
+<audio id="audio" loop preload="none">
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
